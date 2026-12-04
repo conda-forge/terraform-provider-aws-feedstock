@@ -1,6 +1,6 @@
 {% set provider = "aws" %}
 {% set goname = "github.com/hashicorp/terraform-provider-"+provider.lower() %}
-{% set version = "6.73.0" %}
+{% set version = "6.75.0" %}
 
 {% set name = goname.split('/')[-1] %}
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://{{ goname }}/archive/v{{ version }}.tar.gz
-  sha256: 5489385de4c54d6d71cc9aa6ea398d5863bf4647fe355bd833ac2955055826ee
+  sha256: f2702ec8ebc0c7e0e6fd15c3b31be10ba6340aa3a2fbe7dc424b35c9613fc22d
 
 build:
   number: 0
